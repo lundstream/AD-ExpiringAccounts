@@ -1,0 +1,5 @@
+# DPAPI-encrypted SMTP credentials (per-user, per-machine — never commit)
+smtp-credential.xml
+
+# Notification state file (runtime-generated)
+SentNotifications.json
